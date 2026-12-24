@@ -1,0 +1,6 @@
+# L'emulatore gira dalla RAM: la cache della flash resta alla ROM del gioco
+[mapping:gbesp]
+archive: libmain.a
+entries:
+    main (noflash)
+    render (noflash)
